@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.45 system-ui, sans-serif; color: #1d2433; background: #f5f6f8; }
+main { max-width: 1200px; margin: 0 auto; padding: 24px; }
+h1 { margin: 0; font-size: 24px; } .sub { color: #5b6475; margin: 4px 0 16px; }
+.summary { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
+.stat { background: #fff; border: 1px solid #e1e4ea; border-radius: 8px; padding: 12px 16px; display: flex; flex-direction: column; }
+.stat .value { font-size: 24px; font-weight: 600; } .stat .label { color: #5b6475; }
+.stat.warn .value { color: #b25e00; } .stat.bad .value { color: #b42318; }
+.layout { display: grid; grid-template-columns: 420px 1fr; gap: 16px; align-items: start; }
+.list, .detail, .placeholder { background: #fff; border: 1px solid #e1e4ea; border-radius: 8px; padding: 12px; }
+.filters { display: grid; grid-template-columns: 1fr auto auto; gap: 8px; margin-bottom: 8px; }
+input, select, textarea { font: inherit; padding: 6px 8px; border: 1px solid #c9ced8; border-radius: 6px; width: 100%; }
+ul { list-style: none; margin: 0; padding: 0; }
+.row { color: inherit; width: 100%; display: grid; grid-template-columns: 36px 1fr auto; gap: 8px; align-items: center; text-align: left; background: none; border: 0; border-bottom: 1px solid #eef0f3; padding: 10px 6px; cursor: pointer; font: inherit; }
+.row:hover, .row.selected { background: #eef4ff; }
+.main small { display: block; color: #5b6475; }
+.pill { font-size: 12px; font-weight: 600; border-radius: 4px; padding: 2px 6px; text-align: center; background: #eef0f3; }
+.pill.P1 { background: #fde8e7; color: #b42318; } .pill.P2 { background: #fff1de; color: #b25e00; }
+.status { font-size: 12px; color: #5b6475; } .sla { color: #b42318; font-style: normal; display: block; }
+table { width: 100%; border-collapse: collapse; } th, td { text-align: left; padding: 6px; border-bottom: 1px solid #eef0f3; }
+tr.issue td { background: #fff5f4; } tr.issue td:last-child { color: #b42318; font-weight: 600; }
+.findings li { margin-bottom: 8px; } .findings span { color: #3d4a5c; }
+.actions { display: grid; gap: 8px; margin-top: 12px; }
+.actions button { justify-self: start; } .actions button { font: inherit; padding: 6px 12px; border-radius: 6px; border: 1px solid #2459c4; background: #2459c4; color: #fff; cursor: pointer; }
+.actions button.secondary { background: #fff; color: #2459c4; } button:disabled { opacity: .6; }
+.error { color: #b42318; } .ok { color: #1a7f37; } .empty, .placeholder { color: #5b6475; }
